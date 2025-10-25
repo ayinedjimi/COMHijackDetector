@@ -118,6 +118,16 @@ Pour chaque ruche (HKCU, HKLM):
 - --
 
 
+# 🚀 Voir contenu registre complet
+
+# 🚀 Vérifier processus utilisant ce CLSID
+
+# 🚀 Hash du fichier suspect
+
+# 🚀 HKCU (sans admin)
+
+# 🚀 HKLM (nécessite admin)
+
 ## Compilation
 
 ### Prérequis
@@ -144,16 +154,6 @@ cl.exe /W4 /EHsc /O2 /std:c++17 /D_UNICODE /DUNICODE ^
 
 - --
 
-
-# 🚀 Voir contenu registre complet
-
-# 🚀 Vérifier processus utilisant ce CLSID
-
-# 🚀 Hash du fichier suspect
-
-# 🚀 HKCU (sans admin)
-
-# 🚀 HKLM (nécessite admin)
 
 ## 🚀 Utilisation
 
@@ -389,6 +389,14 @@ Pour bugs ou questions :
 
 **Note** : Outil destiné à professionnels sécurité et forensics. Ne pas supprimer CLSIDs sans vérification!
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 
