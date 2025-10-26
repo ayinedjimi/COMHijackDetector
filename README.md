@@ -21,6 +21,16 @@
 - --
 
 
+# 🚀 Voir contenu registre complet
+
+# 🚀 Vérifier processus utilisant ce CLSID
+
+# 🚀 Hash du fichier suspect
+
+# 🚀 HKCU (sans admin)
+
+# 🚀 HKLM (nécessite admin)
+
 ## ✨ Fonctionnalités Principales
 
 ### 1. Scan Registre Complet
@@ -82,16 +92,6 @@
 
 - --
 
-
-# 🚀 Voir contenu registre complet
-
-# 🚀 Vérifier processus utilisant ce CLSID
-
-# 🚀 Hash du fichier suspect
-
-# 🚀 HKCU (sans admin)
-
-# 🚀 HKLM (nécessite admin)
 
 ## Architecture Technique
 
@@ -389,6 +389,14 @@ Pour bugs ou questions :
 
 **Note** : Outil destiné à professionnels sécurité et forensics. Ne pas supprimer CLSIDs sans vérification!
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
