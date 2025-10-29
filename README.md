@@ -7,6 +7,16 @@
 
 ---
 
+# 🚀 Voir contenu registre complet
+
+# 🚀 Vérifier processus utilisant ce CLSID
+
+# 🚀 Hash du fichier suspect
+
+# 🚀 HKCU (sans admin)
+
+# 🚀 HKLM (nécessite admin)
+
 ## 📋 Description
 
 **COM Hijack Detector** est un outil forensics spécialisé dans la détection des techniques de persistence et d'élévation de privilèges via **COM hijacking**. Cette technique exploite le système Component Object Model (COM) de Windows pour détourner l'exécution de code en remplaçant ou en surchargeant des entrées de registre CLSID légitimes.
@@ -20,16 +30,6 @@
 
 - --
 
-
-# 🚀 Voir contenu registre complet
-
-# 🚀 Vérifier processus utilisant ce CLSID
-
-# 🚀 Hash du fichier suspect
-
-# 🚀 HKCU (sans admin)
-
-# 🚀 HKLM (nécessite admin)
 
 ## ✨ Fonctionnalités Principales
 
@@ -389,6 +389,14 @@ Pour bugs ou questions :
 
 **Note** : Outil destiné à professionnels sécurité et forensics. Ne pas supprimer CLSIDs sans vérification!
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
